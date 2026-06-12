@@ -1,0 +1,20 @@
+
+import 'package:flutter/material.dart';
+import 'package:untitled2/profile_card.dart';
+
+class MyApp extends StatelessWidget {
+  const MyApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      title: 'Flutter Demo',
+      debugShowCheckedModeBanner: false,
+      theme: ThemeData(
+
+        colorScheme: .fromSeed(seedColor: Colors.deepPurple),
+      ),
+      home: const ProfileCard(title: 'Flutter Demo Home Page'),
+    );
+  }
+}
